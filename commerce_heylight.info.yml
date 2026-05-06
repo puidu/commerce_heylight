@@ -1,0 +1,7 @@
+name: 'HeyLight'
+type: module
+description: 'Heylight payment gateway integration (offsite)'
+package: Custom
+core_version_requirement: ^10 || ^11
+dependencies:
+  - commerce:commerce_payment

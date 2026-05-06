@@ -1,0 +1,9 @@
+services:
+  heylight.client:
+    class: Drupal\commerce_heylight\Service\HeylightClient
+    arguments: ['@http_client', '@logger.factory', '@cache.default']
+
+  logger.channel.heylight:
+    class: Drupal\Core\Logger\LoggerChannel
+    factory: logger.factory:get
+    arguments: ['heylight']

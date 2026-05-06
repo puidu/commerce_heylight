@@ -1,0 +1,25 @@
+{
+  "name": "drupal/commerce_heylight",
+  "description": "HeyLight payment gateway integration for Drupal Commerce (offsite)",
+  "type": "drupal-module",
+  "license": "GPL-2.0-or-later",
+  "require": {
+    "php": "^8.1",
+    "drupal/core": "^10 || ^11",
+    "drupal/commerce": "^3.0",
+    "drupal/address": "^2.0"
+  },
+  "require-dev": {
+    "drupal/core-dev": "^10 || ^11"
+  },
+  "autoload": {
+    "psr-4": {
+      "Drupal\\commerce_heylight\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Drupal\\Tests\\commerce_heylight\\": "tests/src/"
+    }
+  }
+}
